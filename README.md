@@ -2,7 +2,7 @@
 
 🏆 **1st Prize Winner — Explorica'23 Science Exhibition**
 
-An Arduino-based **smart, contactless dustbin** that automatically opens its lid when an object or person is detected nearby. The project was built in **2023** with my friend **Bhairavi Ghodmare** as a school science exhibition project.
+An Arduino-based **smart, contactless dustbin** that automatically opens its lid when an object or person is detected nearby. The project was built in **2023** as a school science exhibition project.
 
 ## 🚀 Project Overview
 
@@ -157,11 +157,7 @@ The project was developed with the help of **YouTube tutorials and school labora
 * Basic embedded-system design
 * Hardware-software integration
 
-## 👩‍💻 Project Team
 
-**Aditi Atrey**
-
-**Bhairavi Ghodmare**
 
 Built in **2023** for the **Explorica'23 Science Exhibition**.
 
